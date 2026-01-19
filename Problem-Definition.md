@@ -23,25 +23,6 @@ The proposed machine is designed to provide continuous motion with a compact str
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!--EndFragment-->
 # Question and answer
 
